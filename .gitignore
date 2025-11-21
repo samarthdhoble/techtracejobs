@@ -1,0 +1,43 @@
+# --- Node dependencies ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- Next.js build output ---
+.next/
+out/
+dist/
+.vercel/
+
+# --- System files ---
+.DS_Store
+Thumbs.db
+
+# --- Env files (CRITICAL: never push your secrets) ---
+.env
+.env.*
+!.env.example
+
+# --- Logs ---
+logs
+*.log
+*.log.*
+debug.log
+
+# --- Temporary files ---
+*.tmp
+*.cache
+.cache/
+coverage/
+
+# --- VSCode ---
+.vscode/
+.history/
+
+# --- OS + Editor crap ---
+*.swp
+*.swo
+*.idea/
+*.iml
